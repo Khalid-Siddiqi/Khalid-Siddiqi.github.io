@@ -48,6 +48,7 @@
       <div class="nav-links">
         <a href="#research">Research</a>
         <a href="#projects">Projects</a>
+        <a href="#open-source">Open source</a>
         <a href="#publications">Publications</a>
         <a href="#writing">Writing</a>
         <a href="#teaching">Teaching</a>
@@ -67,6 +68,8 @@
           I work on medical AI, with a focus on medical imaging, multimodal learning,
           and longitudinal clinical data. I build and evaluate machine-learning
           workflows, contribute to research, and share what I learn through writing.
+          I also maintain <a href="#open-source">an open-source Python library</a> for
+          analysing household survey data from the Pakistan Bureau of Statistics.
         </p>
         <div class="hero-actions rise-3">
           <a href="mailto:khalid20031016@gmail.com?subject=AI%20Research%20Collaboration" class="btn btn-accent">Discuss a collaboration <span class="arrow">&rarr;</span></a>
@@ -157,9 +160,67 @@
       </div>
     </section>
 
-    <section id="publications" class="container section">
+    <section id="open-source" class="container section">
       <div class="section-head">
         <span class="section-num">03</span>
+        <h2>Open source</h2>
+      </div>
+      <p class="section-sub">Software I build and maintain for others to use. My current focus is tooling for Pakistani household survey data.</p>
+      <article class="oss-card">
+        <div class="oss-top">
+          <div>
+            <p class="card-kicker">Python package &middot; v0.1.0 &middot; MIT license</p>
+            <h3 class="oss-title">PBS Survey Analysis</h3>
+          </div>
+          <span class="row-meta">Actively maintained</span>
+        </div>
+        <p class="oss-desc">I designed, built, and published <code>pbs-survey-analysis</code>, a Python library for analysing household survey microdata from the Pakistan Bureau of Statistics, such as HIES and PSLM. Analysts repeat the same steps with this data: applying survey weights, ranking households, and building quintiles. Small differences in those steps produce numbers that are hard to compare. The library implements them once, with tests and documentation, so results can be checked and reproduced.</p>
+        <div class="oss-grid">
+          <div>
+            <p class="teaching-col-label">In version 0.1.0</p>
+            <ul class="teaching-list">
+              <li>Classifies households into weighted consumption quintiles using survey weights. Results are reported by households by default, with an option to report by population.</li>
+              <li>Shows values in PPP dollars at a conversion rate the user supplies.</li>
+              <li>I checked it against my own analysis of 30,123 households from HIES 2024-25. The quintile cut-points matched exactly, and all but 3 households were placed in the same quintile; those 3 sit exactly on a boundary.</li>
+              <li>It has 25 automated tests, input checks that catch common data errors, and documented statistical choices.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="teaching-col-label">Where it is going</p>
+            <ul class="teaching-list">
+              <li>I maintain the package so that economists, students, analysts, and journalists can use it in their own work.</li>
+              <li>My goal is to extend it to all of the surveys the Pakistan Bureau of Statistics makes available.</li>
+              <li>Bug reports, feature requests, and contributions are welcome on GitHub.</li>
+            </ul>
+          </div>
+        </div>
+        <pre class="install"><code>pip install pbs-survey-analysis</code></pre>
+        <div class="oss-cite">
+          <p class="teaching-col-label">How to cite</p>
+          <p class="cite-text">Siddiqui, K. K. (2026). <em>PBS Survey Analysis: tools for analysing Pakistan Bureau of Statistics household survey data</em> (Version 0.1.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.24703079" target="_blank" rel="noopener">https://doi.org/10.5281/zenodo.24703079</a></p>
+          <dl class="oss-links">
+            <dt>PyPI</dt>
+            <dd><a href="https://pypi.org/project/pbs-survey-analysis/" target="_blank" rel="noopener">pypi.org/project/pbs-survey-analysis</a></dd>
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/Khalid-Siddiqi/pbs-survey-analysis" target="_blank" rel="noopener">github.com/Khalid-Siddiqi/pbs-survey-analysis</a></dd>
+            <dt>DOI</dt>
+            <dd><a href="https://doi.org/10.5281/zenodo.24703079" target="_blank" rel="noopener">10.5281/zenodo.24703079</a></dd>
+          </dl>
+        </div>
+        <div class="card-tags"><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">NumPy</span><span class="tag">Survey statistics</span><span class="tag">pytest</span><span class="tag">GitHub Actions</span><span class="tag">PyPI</span></div>
+        <div class="hero-actions" style="margin-top:1.6rem;">
+          <a href="https://github.com/Khalid-Siddiqi/pbs-survey-analysis" target="_blank" rel="noopener" class="btn btn-accent">View on GitHub <span class="arrow">&rarr;</span></a>
+          <a href="https://pypi.org/project/pbs-survey-analysis/" target="_blank" rel="noopener" class="btn btn-ghost">PyPI</a>
+          <a href="https://doi.org/10.5281/zenodo.24703079" target="_blank" rel="noopener" class="btn btn-ghost">Zenodo DOI</a>
+          <a href="https://github.com/Khalid-Siddiqi/pbs-survey-analysis/issues" target="_blank" rel="noopener" class="btn btn-ghost">Report an issue</a>
+        </div>
+        <p class="oss-note">This is an independent project. It is not an official PBS product and is not affiliated with or endorsed by the Pakistan Bureau of Statistics.</p>
+      </article>
+    </section>
+
+    <section id="publications" class="container section">
+      <div class="section-head">
+        <span class="section-num">04</span>
         <h2>Publications</h2>
       </div>
       <p class="section-sub">Published work and a manuscript currently under review.</p>
@@ -190,7 +251,7 @@
     <section id="writing" class="container section">
       <div class="writing-card">
         <div class="section-head">
-          <span class="section-num">04</span>
+          <span class="section-num">05</span>
           <h2>Writing</h2>
         </div>
         <p class="writing-lede">
@@ -206,7 +267,7 @@
 
     <section id="teaching" class="container section">
       <div class="section-head">
-        <span class="section-num">05</span>
+        <span class="section-num">06</span>
           <h2>Leadership, teaching, and mentorship</h2>
         </div>
         <div class="teaching-grid">
@@ -233,7 +294,7 @@
     </section>
 
     <section id="collaborate" class="container collaborate">
-      <p class="eyebrow">06</p>
+      <p class="eyebrow">07</p>
       <h2>Interested in working together?</h2>
       <p class="lede">
         I am open to collaboration with researchers, clinical teams, and engineers
