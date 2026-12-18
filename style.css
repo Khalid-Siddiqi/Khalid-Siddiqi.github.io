@@ -388,6 +388,27 @@ a.row .row-arrow { transition: color 0.2s ease; }
 a.row:hover .row-title,
 a.row:hover .row-arrow { color: var(--ks-accent); }
 
+.row-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.4rem;
+  margin: 1rem 0 0;
+  font-size: 0.85rem;
+}
+
+.row-links a {
+  color: var(--ks-ink, inherit);
+  text-decoration: underline;
+  text-decoration-color: var(--ks-rule);
+  text-underline-offset: 3px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.row-links a:hover { color: var(--ks-accent); text-decoration-color: var(--ks-accent); }
+
+.teaching-list a { text-decoration: underline; text-decoration-color: var(--ks-rule); text-underline-offset: 3px; }
+.teaching-list a:hover { color: var(--ks-accent); text-decoration-color: var(--ks-accent); }
+
 .row-arrow {
   font-size: 1rem;
   color: var(--ks-muted);
